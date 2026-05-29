@@ -1,0 +1,4 @@
+{"case_id":"math-hint-001","prompt":"Give a grade 7 student a hint for solving 2x + 3 = 11.","expected_keywords":["subtract","divide","x"],"output":"Subtract 3 from both sides to get 2x = 8. Then divide both sides by 2, so x = 4."}
+{"case_id":"product-faq-002","prompt":"Explain why a teacher should review AI-generated questions.","expected_keywords":["accuracy","curriculum","teacher"],"output":"Teachers should review AI-generated questions to check accuracy and make sure the task fits the curriculum."}
+{"case_id":"weak-answer-003","prompt":"Summarize a dashboard error for a product manager.","expected_keywords":["impact","users","next step"],"output":"It is bad and confusing."}
+

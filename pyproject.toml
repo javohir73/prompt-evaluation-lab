@@ -1,0 +1,9 @@
+[project]
+name = "prompt-evaluation-lab"
+version = "0.1.0"
+description = "Repeatable prompt quality evaluation for AI product teams"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+
